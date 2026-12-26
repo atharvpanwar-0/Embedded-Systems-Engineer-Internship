@@ -1,0 +1,5 @@
+Run ID,Firmware version,Environment,Run duration (s),Sensor interval target (ms),Display check target (ms),DHT read duration (us),BMP read duration (us),OLED transfer duration (us),Max loop execution (us),Free heap (bytes),Display checks,Display frames,DHT errors,BMP errors,BMP init failures,OLED init failures,Notes / Evidence
+BASELINE-01,Week2 baseline,BenchTwin or hardware,,,,,,,,,,,,,,
+OPTIMIZED-01,Week3 optimized,BenchTwin or hardware,,,,,,,,,,,,,,
+FAULT-D-01,Week3 optimized,BenchTwin or hardware,,,,,,,,,,,,,,
+FAULT-B-01,Week3 optimized,BenchTwin or hardware,,,,,,,,,,,,,,

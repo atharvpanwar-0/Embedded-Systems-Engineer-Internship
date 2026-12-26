@@ -1,0 +1,11 @@
+Test ID,Test condition / action,Expected observation,Status,Evidence filename,Notes
+W3-01,Compile and start optimized firmware,No compile/runtime startup error; device initialization states printed,Pending,,Record environment and board target
+W3-02,Normal sensor operation for at least 15 seconds,DATA rows appear and readings/status are valid,Pending,,Capture OLED and serial output
+W3-03,Send D in serial monitor then wait for next sensor cycle,DHT status becomes ERR and DHT numeric fields become NA; BMP continues,Pending,,Software invalid-sample injection only
+W3-04,Send D again or N and wait for next sensor cycle,DHT returns to OK if underlying simulator input is valid,Pending,,Capture recovery on a later sample
+W3-05,Send B and wait for next sensor cycle,BMP sample status becomes ERR and BMP values become NA; DHT continues,Pending,,Software invalid-sample injection only
+W3-06,Send B again or N and wait for next sensor cycle,BMP returns to OK if underlying simulator input is valid,Pending,,Capture recovery on a later sample
+W3-07,Run with stable readings for at least 15 seconds,Display checks continue every 500 ms while frame count increases only when dirty,Pending,,Compare counters in METRIC rows
+W3-08,Observe METRIC records,Read durations, OLED transfer duration, maximum loop time and free heap are emitted,Pending,,Save serial log
+W3-09,Compare baseline and optimized OLED frame counts over equal steady-state periods,Optimized firmware sends fewer full frames when values remain unchanged,Pending,,Use equal run duration and same inputs
+W3-10,Review error counters after D/B fault injection,Cumulative DHT/BMP error counters increase as expected,Pending,,Record before/after counters
