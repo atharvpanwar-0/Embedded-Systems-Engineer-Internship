@@ -1,0 +1,9 @@
+Test ID,Test condition,Expected observation,Actual observation,Status,Evidence filename
+W2-01,Start simulation,Startup messages and device initialization status,,Pending,
+W2-02,Valid DHT22 input,Temperature and humidity shown on OLED and serial,,Pending,
+W2-03,Valid BMP280 input,Pressure and BMP temperature shown on OLED and serial,,Pending,
+W2-04,OLED update cycle,Display refreshes using latest stored readings,,Pending,
+W2-05,DHT22 invalid/disconnected,ERR or placeholders shown and logged,,Pending,
+W2-06,BMP280 unavailable,ERR status logged and retry attempted after 5 s,,Pending,
+W2-07,Serial logging,Structured data rows appear at 115200 baud,,Pending,
+W2-08,Continuous run,Sensor and display update intervals remain as configured,,Pending,
